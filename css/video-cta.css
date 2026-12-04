@@ -1,0 +1,80 @@
+/* Motion CTA — used by the homepage. Do not attach to index-classic.html. */
+.cast {
+  padding: 12vh 6vw 14vh;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+  overflow-x: clip;
+}
+.cast-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  gap: clamp(1.8rem, 5vw, 5.5rem);
+  align-items: center;
+  max-width: 1360px;
+  margin: 0 auto;
+  width: 100%;
+}
+.cast-media {
+  margin: 0;
+  position: relative;
+  min-width: 0;
+  background: var(--bg);
+  box-shadow: 0 0 0 1px var(--line);
+}
+.cast-poster,
+.cast-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  object-position: center;
+  background: var(--bg);
+  vertical-align: top;
+}
+.cast-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.cast-rec {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  color: var(--pink-soft);
+  margin: 0;
+  pointer-events: none;
+  text-shadow: 0 0 12px rgba(7, 8, 10, .8);
+}
+.cast-copy { min-width: 0; }
+.cast-title {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(3rem, 8.5vw, 8.5rem);
+  line-height: .82;
+  text-transform: uppercase;
+  margin: .45rem 0 1.4rem;
+}
+.cast-lead {
+  color: #bdb6ba;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  max-width: 28rem;
+  margin: 0 0 1.8rem;
+  line-height: 1.5;
+}
+.cast-copy .btn { margin-bottom: 0; }
+html.rm .cast-video { display: none !important; }
+html.rm .cast-rec { display: none; }
+
+@media (max-width: 900px) {
+  .cast { padding: 10vh 5vw 12vh; }
+  .cast-grid { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+}
+@media (max-width: 600px) {
+  .cast { padding: 8vh 20px 10vh; }
+}
+
+/* test page: smaller section titles (Dec 3) */
+.big-title { font-size: clamp(3rem, 8.5vw, 8.5rem); }
